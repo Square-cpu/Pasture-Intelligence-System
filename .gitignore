@@ -1,0 +1,12 @@
+venv/
+.env
+logs/
+results/
+__pycache__/
+inference/
+*.aux.xml
+Images/
+Images.zip
+data/manifests/*.json
+data/Africa_aggregated_data_up_to-2026-01-31.csv
+experiments/
